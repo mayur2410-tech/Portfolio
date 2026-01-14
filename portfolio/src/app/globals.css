@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+.floating-circle {
+  animation: float 15s infinite ease-in-out;
+}
+@keyframes float {
+  0%, 100% { transform: translate(0, 0); opacity: 0; }
+  50% { transform: translate(10px, -10px); opacity: 0.4; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-in, .animate-out, .zoom-in-95, .zoom-out-95, .slide-in-from-top-2, .slide-in-from-right-2, .slide-in-from-left-2, .slide-in-from-bottom-2 {
+    animation: none;
+  }
+}
